@@ -1,0 +1,5 @@
+deployment:
+  imageURL: joindevops006/joindevops
+  imageVersion: user
+hpa:
+  cpuUtilization: 20

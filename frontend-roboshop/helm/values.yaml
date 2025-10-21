@@ -1,0 +1,6 @@
+deployment:
+  replicas: 2
+  imageVersion: web
+  imageURL: joindevops006/joindevops
+hpa:
+  cpuUtilization: 15
